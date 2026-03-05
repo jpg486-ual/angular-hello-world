@@ -10,9 +10,11 @@ export class HousingService {
     return (await data.json()) ?? [];
   }
   async getHousingLocationById(id: number): Promise<HousingLocationInfo | undefined> {
-    const data = await fetch(`${this.url}?id=${id}`);
-    const locationJson = await data.json();
-    return locationJson[0] ?? {};
+    const data = await fetch(`${this.url}/${id}`);
+    if (!data.ok) {
+      return undefined;
+    }
+    return (await data.json()) as HousingLocationInfo;
   }
   submitApplication(firstName: string, lastName: string, email: string) {
     // tslint:disable-next-line
