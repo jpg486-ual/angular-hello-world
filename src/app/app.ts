@@ -1,6 +1,5 @@
 import {Component} from '@angular/core';
 import {Home} from './home/home';
-import {HousingLocation} from '../housing-location/housing-location';
 
 @Component({
   selector: 'app-root',
