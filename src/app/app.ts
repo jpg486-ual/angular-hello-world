@@ -3,7 +3,7 @@ import {Home} from './home/home';
 import {RouterLink, RouterOutlet} from '@angular/router';
 @Component({
   selector: 'app-root',
-  imports: [Home, RouterOutlet, RouterLink],
+  imports: [Home, RouterLink, RouterOutlet],
   template: `
     <main>
       <a [routerLink]="['/']">
